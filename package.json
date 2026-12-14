@@ -27,22 +27,22 @@
   "license": "Zlib",
   "badges": [
     {
-      "url": "https://vsmarketplacebadge.apphb.com/rating-short/sgryjp.japanese-word-handler.svg",
+      "url": "https://img.shields.io/visual-studio-marketplace/r/sgryjp.japanese-word-handler.png",
       "href": "https://marketplace.visualstudio.com/items?itemName=sgryjp.japanese-word-handler",
       "description": "Rating (VS Marketplace)"
     },
     {
-      "url": "https://vsmarketplacebadge.apphb.com/installs-short/sgryjp.japanese-word-handler.svg",
+      "url": "https://img.shields.io/visual-studio-marketplace/i/sgryjp.japanese-word-handler.png",
       "href": "https://marketplace.visualstudio.com/items?itemName=sgryjp.japanese-word-handler",
       "description": "Number of installations (VS Marketplace)"
     },
     {
-      "url": "https://github.com/sgryjp/japanese-word-handler/actions/workflows/ci.yml/badge.svg",
+      "url": "https://img.shields.io/github/actions/workflow/status/sgryjp/japanese-word-handler/ci.yml.png?branch=main",
       "href": "https://github.com/sgryjp/japanese-word-handler/actions/workflows/ci.yml",
       "description": "CI status"
     },
     {
-      "url": "https://img.shields.io/badge/license-zlib-lightgrey.svg?longCache=true&style=popout",
+      "url": "https://img.shields.io/badge/license-zlib-lightgrey.png?longCache=true&style=popout",
       "href": "https://github.com/sgryjp/japanese-word-handler/blob/master/LICENSE",
       "description": "zlib License"
     }
@@ -146,7 +146,7 @@
     "package-web": "pnpm run check-types && pnpm run lint && node esbuild.js --production",
     "pretest": "pnpm run compile-web",
     "run-in-browser": "vscode-test-web --browserType=chromium --extensionDevelopmentPath=. .",
-    "test": "vscode-test-web --browserType=chromium --extensionDevelopmentPath=. --extensionTestsPath=dist/web/test/suite/extensionTests.js",
+    "test": "vscode-test-web --browserType=chromium --extensionDevelopmentPath=. --extensionTestsPath=dist/web/test/suite/extensionTests.js --esm",
     "vscode:prepublish": "pnpm run package-web",
     "watch-web:esbuild": "node esbuild.js --watch",
     "watch-web:tsc": "tsc --noEmit --watch --project tsconfig.json",
@@ -154,37 +154,20 @@
   },
   "devDependencies": {
     "@esbuild-plugins/node-globals-polyfill": "^0.2.3",
-    "@types/assert": "^1.5.10",
-    "@types/mocha": "^10.0.8",
-    "@types/vscode": "^1.94.0",
-    "@typescript-eslint/eslint-plugin": "^8.7.0",
-    "@typescript-eslint/parser": "^8.7.0",
+    "@types/assert": "^1.5.11",
+    "@types/mocha": "^10.0.10",
+    "@types/vscode": "1.94.0",
+    "@typescript-eslint/eslint-plugin": "^8.61.0",
+    "@typescript-eslint/parser": "^8.61.0",
     "@vscode/test-web": "^0.0.61",
     "assert": "^2.1.0",
-    "esbuild": "^0.24.0",
-    "eslint": "^9.11.1",
-    "glob": "^11.0.0",
-    "mocha": "^10.7.3",
+    "esbuild": "^0.24.2",
+    "eslint": "^9.39.4",
+    "glob": "^11.1.0",
+    "mocha": "^10.8.2",
     "npm-run-all": "^4.1.5",
-    "playwright": "^1.51.1",
+    "playwright": "^1.60.0",
     "process": "^0.11.10",
-    "typescript": "^5.6.2"
-  },
-  "pnpm": {
-    "overrides": {
-      "cross-spawn@<6.0.6": ">=6.0.6",
-      "cross-spawn@>=7.0.0 <7.0.5": ">=7.0.5",
-      "@eslint/plugin-kit@<0.2.3": ">=0.2.3",
-      "koa@>=2.0.0 <2.15.4": ">=2.15.4",
-      "esbuild@<=0.24.2": ">=0.25.0",
-      "tar-fs@>=3.0.0 <3.0.7": ">=3.0.8",
-      "koa@<2.16.1": ">=2.16.1",
-      "tar-fs@>=3.0.0 <3.0.9": ">=3.0.9",
-      "brace-expansion@>=1.0.0 <=1.1.11": ">=1.1.12",
-      "brace-expansion@>=2.0.0 <=2.0.1": ">=2.0.2",
-      "@eslint/plugin-kit@<0.3.4": ">=0.3.4",
-      "koa@>=2.0.0 <2.16.2": ">=2.16.2",
-      "on-headers@<1.1.0": ">=1.1.0"
-    }
+    "typescript": "^5.9.3"
   }
 }
