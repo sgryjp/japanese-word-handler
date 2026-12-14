@@ -2,12 +2,12 @@
 
 # Japanese Word Handler
 
-[![Version (VS Marketplace)](https://vsmarketplacebadge.apphb.com/version-short/sgryjp.japanese-word-handler.svg)](https://marketplace.visualstudio.com/items?itemName=sgryjp.japanese-word-handler)
-![Rating (VS Marketplace)](https://vsmarketplacebadge.apphb.com/rating-star/sgryjp.japanese-word-handler.svg)
-![Installs (VS Marketplace)](https://vsmarketplacebadge.apphb.com/installs-short/sgryjp.japanese-word-handler.svg)
+[![Version (VS Marketplace)](https://img.shields.io/visual-studio-marketplace/v/sgryjp.japanese-word-handler.png)](https://marketplace.visualstudio.com/items?itemName=sgryjp.japanese-word-handler)
+![Rating (VS Marketplace)](https://img.shields.io/visual-studio-marketplace/r/sgryjp.japanese-word-handler.png)
+![Installs (VS Marketplace)](https://img.shields.io/visual-studio-marketplace/i/sgryjp.japanese-word-handler.png)
 &nbsp;
-[![CI status](https://github.com/sgryjp/japanese-word-handler/actions/workflows/ci.yml/badge.svg)](https://github.com/sgryjp/japanese-word-handler/actions/workflows/ci.yml)
-[![zlib license](https://img.shields.io/badge/license-zlib-lightgray.svg?longCache=true&style=popout)](https://github.com/sgryjp/japanese-word-handler/blob/master/LICENSE)
+[![CI status](https://img.shields.io/github/actions/workflow/status/sgryjp/japanese-word-handler/ci.yml.png?branch=main)](https://github.com/sgryjp/japanese-word-handler/actions/workflows/ci.yml)
+[![zlib license](https://img.shields.io/badge/license-zlib-lightgray.png?longCache=true&style=popout)](https://github.com/sgryjp/japanese-word-handler/blob/master/LICENSE)
 
 Better cursor movement in Japanese text for [VS Code](https://code.visualstudio.com).
 
